@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>React Developer Roadmap 2026 — Interaktiv O'quv Platformasi</title>
+  <meta name="description" content="React Developer Roadmap 2026 — Noldan Senior darajaga. Har bir mavzu bo'yicha interaktiv darslar, mashqlar va testlar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Hero -->
+  <header id="hero">
+    <div class="hero-bg"></div>
+    <nav class="nav">
+      <div class="nav-logo">
+        <span class="logo-icon">⚛</span>
+        <span>React Yo'l Xaritasi</span>
+      </div>
+      <div class="nav-links">
+        <a href="#modules" class="nav-link">Modullar</a>
+        <a href="#progress" class="nav-link">Progressim</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <div class="hero-badge">🚀 Senior Mentor tomonidan</div>
+      <h1 class="hero-title">React Developer<br /><span class="gradient-text">Roadmap 2026</span></h1>
+      <p class="hero-subtitle">Noldan Senior darajaga — real loyihalar va interaktiv darslar bilan</p>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">Bosqich</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat-item"><span class="stat-num">7+</span><span class="stat-label">Custom Hooks</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">Real Loyiha</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat-item"><span class="stat-num">4-6</span><span class="stat-label">Oy</span></div>
+      </div>
+      <a href="#modules" class="hero-btn">O'rganishni Boshlash <span>→</span></a>
+    </div>
+    <div class="hero-scroll-hint">↓ Pastga suring</div>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-top" id="progress-bar-top"></div>
+
+  <!-- Overall Progress -->
+  <section class="overall-progress" id="progress">
+    <div class="container">
+      <h2 class="section-title">Umumiy Progressim</h2>
+      <div class="progress-track">
+        <div class="progress-fill" id="overall-fill" style="width:0%"></div>
+      </div>
+      <div class="progress-label" id="progress-label">0 / 30 mavzu bajarildi</div>
+    </div>
+  </section>
+
+  <!-- Modules -->
+  <section id="modules" class="modules-section">
+    <div class="container">
+      <h2 class="section-title">O'quv Modullar</h2>
+      <div class="modules-grid" id="modules-grid">
+        <!-- JS injected -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Lesson Modal -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()"></div>
+  <div class="lesson-modal" id="lesson-modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-inner" id="modal-inner">
+      <!-- JS injected -->
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>⚛ React Developer Roadmap 2026 — Senior Mentor tomonidan</p>
+      <p class="footer-sub">Har kuni kod yozing. Loyihalar portfolio. Xato — o'rganish imkoni.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
